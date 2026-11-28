@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaAngka — Indonesia in Numbers</title>
+<meta name="description" content="Indonesia in numbers: population, economy, people and all 38 provinces. Every figure with a source and a year.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">Nusa<span>Angka</span></a>
+  <nav aria-label="Sections">
+    <a href="#/">Overview</a>
+    <a href="#/economy">Economy</a>
+    <a href="#/people">People</a>
+    <a href="#/provinces">Provinces</a>
+    <a href="#/trends">Trends</a>
+    <a href="#/sources">Sources</a>
+  </nav>
+  <span class="year-badge" title="Current year of the figures">2024</span>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer>
+  <p>Every figure has a source and a year. Built from public data — no tracking, no network requests.</p>
+  <p>Sources: BPS — Statistics Indonesia · World Bank WDI · IMF · UN World Population Prospects. See <a href="#/sources">Sources &amp; method</a>.</p>
+</footer>
+<script src="lib/format.js"></script>
+<script src="lib/state.js"></script>
+<script src="data/national.js"></script>
+<script src="data/trends.js"></script>
+<script src="data/provinces.js"></script>
+<script src="data/sources.js"></script>
+<script src="charts/line.js"></script>
+<script src="charts/bar.js"></script>
+<script src="charts/donut.js"></script>
+<script src="charts/kpi.js"></script>
+<script src="pages/overview.js"></script>
+<script src="pages/economy.js"></script>
+<script src="pages/people.js"></script>
+<script src="pages/provinces.js"></script>
+<script src="pages/trends.js"></script>
+<script src="pages/sources.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
